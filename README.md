@@ -1,8 +1,8 @@
-# Vertual
+# Mediabytez
 
 **Every creative tool, right in your browser.**
 
-Vertual is a browser-native studio of creative and utility tools — video editing
+Mediabytez is a browser-native studio of creative and utility tools — video editing
 with effects & transitions, a Canva-style photo editor, Office↔PDF conversion,
 plus image, audio, data and developer utilities. Everything runs **100% on your
 device**: no sign-up, no upload, no backend, and **no API keys**. Your files

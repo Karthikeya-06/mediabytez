@@ -4,7 +4,7 @@ import { useState } from "react";
 import ToolShell from "@/components/ui/ToolShell";
 import { Button, CopyButton } from "@/components/ui/Primitives";
 
-const SAMPLE = `{"name":"Vertual","tools":43,"local":true,"tags":["video","image","pdf"]}`;
+const SAMPLE = `{"name":"Mediabytez","tools":43,"local":true,"tags":["video","image","pdf"]}`;
 
 export default function Page() {
   const [input, setInput] = useState("");

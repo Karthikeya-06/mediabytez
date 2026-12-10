@@ -6,7 +6,7 @@ import { Button, Field } from "@/components/ui/Primitives";
 import Icon from "@/components/ui/Icon";
 
 export default function Page() {
-  const [text, setText] = useState("https://vertual.studio");
+  const [text, setText] = useState("https://mediabytez.studio");
   const [fg, setFg] = useState("#191714");
   const [bg, setBg] = useState("#f4f1ea");
   const [png, setPng] = useState("");

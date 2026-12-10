@@ -12,7 +12,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { id } = await params;
   const cat = categoryMeta(id);
-  return { title: cat ? `${cat.name} tools — Vertual` : "Vertual" };
+  return { title: cat ? `${cat.name} tools — Mediabytez` : "Mediabytez" };
 }
 
 export default async function CategoryPage({ params }) {

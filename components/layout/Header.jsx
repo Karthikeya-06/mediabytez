@@ -20,13 +20,18 @@ export default function Header() {
   return (
     <header
       className={`sticky top-0 z-50 transition-all duration-500 ${
-        scrolled ? "bg-paper/85 backdrop-blur-md border-b border-line" : "bg-transparent border-b border-transparent"
+        scrolled ? "glass border-b border-line" : "bg-transparent border-b border-transparent"
       }`}
     >
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8 h-16 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2.5 group">
-          <span className="w-7 h-7 rounded-full bg-ink text-paper grid place-items-center text-[13px] font-serif">V</span>
-          <span className="text-[15px] tracking-tight font-medium">Vertual</span>
+          <span
+            className="w-7 h-7 rounded-lg grid place-items-center text-[13px] font-serif text-white shadow-[0_0_18px_-4px_var(--accent)]"
+            style={{ background: "linear-gradient(135deg, var(--neon-1), var(--neon-2) 55%, var(--neon-3))" }}
+          >
+            m
+          </span>
+          <span className="text-[15px] tracking-tight font-semibold lowercase">mediabytez</span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-7 text-[13.5px] text-ink-soft">
@@ -37,10 +42,10 @@ export default function Header() {
           <Link href="/#support" className="link-sweep hover:text-ink transition-colors">Support</Link>
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2.5">
           <button
             onClick={() => setPaletteOpen(true)}
-            className="flex items-center gap-2.5 h-9 pl-3 pr-2.5 rounded-full border border-line hover:border-ink transition-colors text-ink-soft hover:text-ink"
+            className="flex items-center gap-2.5 h-9 pl-3 pr-2.5 rounded-full border border-line hover:border-accent/50 transition-colors text-ink-soft hover:text-ink"
           >
             <Icon name="search" className="w-4 h-4" />
             <span className="hidden sm:inline text-[13px]">Search</span>
@@ -48,14 +53,14 @@ export default function Header() {
           </button>
           <Link
             href="/favorites"
-            className="h-9 w-9 grid place-items-center rounded-full border border-line hover:border-ink hover:text-ink text-ink-soft transition-colors"
+            className="h-9 w-9 grid place-items-center rounded-full border border-line hover:border-accent/50 hover:text-ink text-ink-soft transition-colors"
             aria-label="Favorites"
           >
             <Icon name="star" className="w-4 h-4" />
           </Link>
           <button
             onClick={toggleTheme}
-            className="h-9 w-9 grid place-items-center rounded-full border border-line hover:border-ink hover:text-ink text-ink-soft transition-colors"
+            className="h-9 w-9 grid place-items-center rounded-full border border-line hover:border-accent/50 hover:text-ink text-ink-soft transition-colors"
             aria-label="Toggle light / dark theme"
             title="Toggle theme"
           >
@@ -66,7 +71,7 @@ export default function Header() {
               href={SUPPORT.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:flex items-center gap-1.5 h-9 pl-3 pr-3.5 rounded-full bg-accent text-white hover:brightness-110 transition-all text-[13px] font-medium"
+              className="hidden sm:flex items-center gap-1.5 h-9 pl-3.5 pr-4 rounded-full btn-pink text-[13px]"
               aria-label={SUPPORT.label}
             >
               <Icon name="coffee" className="w-4 h-4" /> Support

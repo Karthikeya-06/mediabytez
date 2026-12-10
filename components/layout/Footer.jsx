@@ -9,8 +9,13 @@ export default function Footer() {
         <div className="grid md:grid-cols-[1.4fr_1fr_1fr_1.1fr] gap-12">
           <div>
             <div className="flex items-center gap-2.5 mb-5">
-              <span className="w-7 h-7 rounded-full bg-film-paper text-film grid place-items-center text-[13px] font-serif">V</span>
-              <span className="text-[15px] font-medium">Vertual</span>
+              <span
+                className="w-7 h-7 rounded-lg grid place-items-center text-[13px] font-serif text-white"
+                style={{ background: "linear-gradient(135deg, var(--neon-1), var(--neon-2) 55%, var(--neon-3))" }}
+              >
+                m
+              </span>
+              <span className="text-[15px] font-semibold lowercase">mediabytez</span>
             </div>
             <p className="serif text-3xl font-light leading-tight max-w-sm">
               Every creative tool, running where your files already are.
@@ -32,7 +37,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <p className="eyebrow text-film-paper/40 mb-5">Vertual</p>
+            <p className="eyebrow text-film-paper/40 mb-5">Mediabytez</p>
             <ul className="space-y-2.5 text-sm text-film-paper/70">
               <li><Link href="/tools" className="link-sweep hover:text-film-paper">All tools</Link></li>
               <li><Link href="/tools/video-editor" className="link-sweep hover:text-film-paper">Video editor</Link></li>
@@ -60,7 +65,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-16 pt-8 border-t border-film-paper/15 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-film-paper/40">
-          <span>© 2026 Vertual. Built for the browser.</span>
+          <span>© 2026 Mediabytez. Built for the browser.</span>
           <span>Nothing leaves your device.</span>
         </div>
       </div>

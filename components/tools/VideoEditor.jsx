@@ -308,7 +308,7 @@ export default function VideoEditor() {
       {/* ============ TOP BAR ============ */}
       <div className="flex items-center justify-between gap-3 px-3 h-12 border-b border-line bg-paper-2/60">
         <div className="flex items-center gap-2 text-[12px] text-ink-soft">
-          <span className="font-medium text-ink">Vertual Studio</span>
+          <span className="font-medium text-ink">Mediabytez Studio</span>
           <span className="text-muted hidden sm:inline">· {clips.length} clip{clips.length > 1 ? "s" : ""} · {res.name} · {options.fps}fps</span>
         </div>
         <div className="flex items-center gap-2">
@@ -626,7 +626,7 @@ export default function VideoEditor() {
             <div className="flex items-center justify-between mb-4"><h3 className="font-medium">Export MP4</h3>{!exporting && <button onClick={() => setShowExport(false)} className="text-paper/60 hover:text-paper"><Icon name="close" className="w-4 h-4" /></button>}</div>
             {!exporting && !result && <><Button variant="accent" className="w-full" onClick={doExport}>Render {fmt(total)} · {res.name}</Button><p className="text-[11px] text-paper/50 mt-3 text-center">Rendered in your browser with ffmpeg.wasm. First run loads the engine (~32 MB), then cached.</p></>}
             {exporting && (<div><p className="text-[13px] mb-3">{stageMsg}</p><div className="h-1.5 rounded-full bg-paper/20 overflow-hidden"><div className="h-full bg-accent transition-all" style={{ width: `${Math.round(progress * 100)}%` }} /></div><p className="text-[11px] text-paper/50 mt-2">{Math.round(progress * 100)}%</p></div>)}
-            {result && !exporting && (<div><video src={result} controls className="w-full rounded-lg mb-3" /><a href={result} download="vertual-edit.mp4"><Button variant="accent" className="w-full"><Icon name="download" className="w-4 h-4" /> Download MP4 ({(resultSize / 1e6).toFixed(1)} MB)</Button></a><button onClick={() => { setResult(null); }} className="w-full mt-2 text-[12px] text-paper/60 hover:text-paper">Render again</button></div>)}
+            {result && !exporting && (<div><video src={result} controls className="w-full rounded-lg mb-3" /><a href={result} download="mediabytez-edit.mp4"><Button variant="accent" className="w-full"><Icon name="download" className="w-4 h-4" /> Download MP4 ({(resultSize / 1e6).toFixed(1)} MB)</Button></a><button onClick={() => { setResult(null); }} className="w-full mt-2 text-[12px] text-paper/60 hover:text-paper">Render again</button></div>)}
             {err && <p className="text-[12px] text-accent-soft mt-3">{err}</p>}
           </div>
         </div>

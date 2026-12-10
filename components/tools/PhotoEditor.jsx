@@ -350,7 +350,7 @@ export default function PhotoEditor() {
               <Button variant="dark" onClick={() => exportImage("image/jpeg")} className="border border-paper/20">Export JPG</Button>
             </div>
           ) : (
-            <a href={result.url} download={`vertual-photo.${result.ext}`}>
+            <a href={result.url} download={`mediabytez-photo.${result.ext}`}>
               <Button variant="accent" className="w-full"><Icon name="download" className="w-4 h-4" /> Download .{result.ext}</Button>
             </a>
           )}

@@ -1,8 +1,10 @@
-import { Fraunces, Inter, Geist_Mono } from "next/font/google";
+import { Fraunces, Inter, Geist_Mono, Poppins } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import CommandPalette from "@/components/layout/CommandPalette";
+import ScrollProgress from "@/components/layout/ScrollProgress";
+import SmoothScroll from "@/components/providers/SmoothScroll";
 import { AppProvider } from "@/components/providers/AppProvider";
 
 const fraunces = Fraunces({
@@ -20,25 +22,33 @@ const mono = Geist_Mono({
   variable: "--font-mono-geist",
   display: "swap",
 });
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-poppins",
+  display: "swap",
+});
 
 export const metadata = {
-  title: "Vertual — Every creative tool. Right in your browser.",
+  title: "Mediabytez — Every creative tool. Right in your browser.",
   description:
     "A browser-native studio of creative and utility tools — video editing with effects & transitions, audio, image, PDF, data and developer tools. No sign-up, no upload, no API keys. Your files never leave your device.",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${fraunces.variable} ${inter.variable} ${mono.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`${fraunces.variable} ${inter.variable} ${mono.variable} ${poppins.variable}`} suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('vertual:theme');if(!t){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`,
+            __html: `(function(){try{var t=localStorage.getItem('mediabytez:theme');if(!t){t='light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();`,
           }}
         />
       </head>
-      <body className="grain antialiased">
+      <body className="antialiased">
         <AppProvider>
+          <SmoothScroll />
+          <ScrollProgress />
           <Header />
           <main className="min-h-screen">{children}</main>
           <Footer />

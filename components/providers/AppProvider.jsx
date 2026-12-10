@@ -4,9 +4,9 @@ import { createContext, useContext, useEffect, useState, useCallback } from "rea
 
 const AppContext = createContext(null);
 
-const FAV_KEY = "vertual:favorites";
-const RECENT_KEY = "vertual:recents";
-const THEME_KEY = "vertual:theme";
+const FAV_KEY = "mediabytez:favorites";
+const RECENT_KEY = "mediabytez:recents";
+const THEME_KEY = "mediabytez:theme";
 
 export function AppProvider({ children }) {
   const [favorites, setFavorites] = useState([]);

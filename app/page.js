@@ -4,6 +4,7 @@ import DropZone from "@/components/home/DropZone";
 import Reveal from "@/components/ui/Reveal";
 import ToolCard from "@/components/ui/ToolCard";
 import Icon from "@/components/ui/Icon";
+import Manifesto from "@/components/home/Manifesto";
 import { CATEGORIES, FEATURED, toolsByCategory, categoryCount, TOTAL_TOOLS } from "@/lib/tools";
 import { SUPPORT } from "@/lib/site";
 
@@ -11,13 +12,6 @@ const MARQUEE = [
   "Video editing", "Transitions", "Image compression", "PDF merge",
   "Audio trim", "Color tools", "JSON", "QR codes", "Base64", "Metadata",
   "GIF maker", "Hashing",
-];
-
-const PRIVACY = [
-  { t: "Processed locally", d: "Files are read by this tab and handled with native browser APIs. No server round-trips." },
-  { t: "No cloud, no AI calls", d: "There are no external processing services and no API keys — ever." },
-  { t: "No account", d: "Nothing to sign in to. Favorites and recents live only in your browser." },
-  { t: "Works offline", d: "Once the page has loaded, the tools keep working without a connection." },
 ];
 
 export default function Home() {
@@ -97,26 +91,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Privacy */}
-      <section id="privacy" className="bg-film text-film-paper py-28 mt-16">
-        <div className="mx-auto max-w-[1400px] px-5 sm:px-8">
-          <Reveal className="max-w-2xl mb-16">
-            <p className="eyebrow text-film-paper/40 mb-4">How it works</p>
-            <h2 className="display text-5xl sm:text-7xl">
-              Your files never leave this device.
-            </h2>
-          </Reveal>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12">
-            {PRIVACY.map((p, i) => (
-              <Reveal key={p.t} delay={i * 0.08}>
-                <div className="serif text-2xl text-accent-soft mb-4">{String(i + 1).padStart(2, "0")}</div>
-                <h3 className="text-lg font-medium mb-2">{p.t}</h3>
-                <p className="text-[13.5px] text-film-paper/55 leading-relaxed">{p.d}</p>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* How it works — word-by-word illuminated manifesto */}
+      <Manifesto />
 
       {/* Support / Contribute */}
       {SUPPORT.enabled && (
@@ -126,7 +102,7 @@ export default function Home() {
               <Icon name="heart" className="w-7 h-7" />
             </div>
             <p className="eyebrow mb-4">Help keep it free</p>
-            <h2 className="display text-4xl sm:text-6xl max-w-3xl mx-auto mb-5">Support Vertual</h2>
+            <h2 className="display text-4xl sm:text-6xl max-w-3xl mx-auto mb-5">Support Mediabytez</h2>
             <p className="text-[15px] sm:text-lg text-ink-soft leading-relaxed max-w-xl mx-auto mb-9">
               {SUPPORT.blurb}
             </p>

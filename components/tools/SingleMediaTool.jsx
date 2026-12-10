@@ -35,7 +35,7 @@ const fmt = (s) => {
  */
 export default function SingleMediaTool({
   accept, kind = "video", dropLabel, dropHint,
-  defaultOpts = {}, renderControls, buildArgs, resultKind = "video", downloadBase = "vertual",
+  defaultOpts = {}, renderControls, buildArgs, resultKind = "video", downloadBase = "mediabytez",
 }) {
   const [file, setFile] = useState(null);
   const [meta, setMeta] = useState(null);
