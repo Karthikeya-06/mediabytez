@@ -7,6 +7,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { TOOLS, TOTAL_TOOLS } from "@/lib/tools";
 import { useApp } from "@/components/providers/AppProvider";
 import Icon from "@/components/ui/Icon";
+import LogoMark from "@/components/ui/LogoMark";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
@@ -128,10 +129,7 @@ export default function Hero() {
           Free · Private · 100% in your browser
         </div>
 
-        <div className="h-mark mx-auto mb-7 w-14 h-14 rounded-2xl grid place-items-center text-white text-2xl font-serif shadow-[0_10px_30px_-10px_rgba(0,0,0,0.4)]"
-          style={{ background: "linear-gradient(135deg, var(--neon-1), var(--neon-2) 55%, var(--neon-3))" }}>
-          m
-        </div>
+        <LogoMark className="h-mark mx-auto mb-7 w-14 h-14 drop-shadow-[0_10px_30px_-10px_rgba(0,0,0,0.4)]" rounded={16} />
 
         <h1 className="display text-[clamp(2.6rem,8vw,6rem)] text-ink">
           <span className="h-line block overflow-hidden"><span className="block">Every creative tool,</span></span>

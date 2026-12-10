@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CATEGORIES } from "@/lib/tools";
 import { SUPPORT } from "@/lib/site";
+import LogoMark from "@/components/ui/LogoMark";
 
 export default function Footer() {
   return (
@@ -9,12 +10,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-[1.4fr_1fr_1fr_1.1fr] gap-12">
           <div>
             <div className="flex items-center gap-2.5 mb-5">
-              <span
-                className="w-7 h-7 rounded-lg grid place-items-center text-[13px] font-serif text-white"
-                style={{ background: "linear-gradient(135deg, var(--neon-1), var(--neon-2) 55%, var(--neon-3))" }}
-              >
-                m
-              </span>
+              <LogoMark className="w-7 h-7" />
               <span className="text-[15px] font-semibold lowercase">mediabytez</span>
             </div>
             <p className="serif text-3xl font-light leading-tight max-w-sm">

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useApp } from "@/components/providers/AppProvider";
 import Icon from "@/components/ui/Icon";
+import LogoMark from "@/components/ui/LogoMark";
 import { SUPPORT } from "@/lib/site";
 
 export default function Header() {
@@ -25,12 +26,7 @@ export default function Header() {
     >
       <div className="mx-auto max-w-[1400px] px-5 sm:px-8 h-16 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2.5 group">
-          <span
-            className="w-7 h-7 rounded-lg grid place-items-center text-[13px] font-serif text-white shadow-[0_0_18px_-4px_var(--accent)]"
-            style={{ background: "linear-gradient(135deg, var(--neon-1), var(--neon-2) 55%, var(--neon-3))" }}
-          >
-            m
-          </span>
+          <LogoMark className="w-7 h-7 drop-shadow-[0_0_18px_-4px_var(--accent)]" />
           <span className="text-[15px] tracking-tight font-semibold lowercase">mediabytez</span>
         </Link>
 
