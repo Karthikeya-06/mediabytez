@@ -6,6 +6,7 @@ import CommandPalette from "@/components/layout/CommandPalette";
 import ScrollProgress from "@/components/layout/ScrollProgress";
 import SmoothScroll from "@/components/providers/SmoothScroll";
 import { AppProvider } from "@/components/providers/AppProvider";
+import { Analytics } from "@vercel/analytics/next";
 import { SITE, SITE_URL } from "@/lib/site";
 import { TOTAL_TOOLS } from "@/lib/tools";
 
@@ -112,6 +113,7 @@ export default function RootLayout({ children }) {
           <Footer />
           <CommandPalette />
         </AppProvider>
+        <Analytics />
       </body>
     </html>
   );
